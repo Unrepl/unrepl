@@ -98,10 +98,10 @@ Clients willing to display a user prompt in the way traditionally done by `cloju
 The payload is a map with a required key `:ex` which maps to the exception, and a second optional key `:phase` which can take 5 values:
 
  * `:unknown`, (default) no indication on the source of the exception.
- * `:read`, the exception occured during `read` and is more likely a syntax error. (May be an IO or any exception when `*read-eval*` is used.)
- * `:eval`, the exception occured during `eval`.
- * `:print`, the exception occured during `print`.
- * `:repl`, the exception occured in the repl code itself, fill an issue.
+ * `:read`, the exception occurred during `read` and is more likely a syntax error. (May be an IO or any exception when `*read-eval*` is used.)
+ * `:eval`, the exception occurred during `eval`.
+ * `:print`, the exception occurred during `print`.
+ * `:repl`, the exception occurred in the repl code itself, fill an issue.
 
 #### `:log`
 
@@ -295,7 +295,7 @@ No parameter. Aborts the current running evaluation. Upon success a `[:interrupt
 
 ##### `:background`
 
-No parameter. Transforms the current running evaluation in a Future. Upon success returns true (on `aux`) and the evaluation (on `user`) immediatly returns `[:eval a-future id]`.
+No parameter. Transforms the current running evaluation in a Future. Upon success returns true (on `aux`) and the evaluation (on `user`) immediately returns `[:eval a-future id]`.
 
 Upon completion of the future a `[:bg-eval value id]` is sent (on the main repl).
 
