@@ -2,7 +2,7 @@
 
 ## Status
 
-This document is a work in progress but is mostly stable at this point (few breakings change to expect). A companion implementation is available in the `unrepl.repl` namespace.
+This document is a work in progress but is mostly stable at this point (few breaking changes to expect). A companion implementation is available in the `unrepl.repl` namespace.
 
 You can ask questions and share feedback on the `#unrepl` channel on the Clojurians Slack.
 
@@ -34,7 +34,7 @@ This protocol is designed to be extended, extensions just have to be namespaced 
 
 The input is expected to be free form (a character stream)
 
-The output is a stream of EDN datastructures.
+The output is a stream of EDN data structures.
 
 To be more precise it's a stream of 2/3-item tuples, e.g. `[:read {:some :payload} 1]`, where:
 
@@ -98,10 +98,10 @@ Clients willing to display a user prompt in the way traditionally done by `cloju
 The payload is a map with a required key `:ex` which maps to the exception, and a second optional key `:phase` which can take 5 values:
 
  * `:unknown`, (default) no indication on the source of the exception.
- * `:read`, the exception occured during `read` and is more likely a syntax error. (May be an IO or any exception when `*read-eval*` is used.)
- * `:eval`, the exception occured during `eval`.
- * `:print`, the exception occured during `print`.
- * `:repl`, the exception occured in the repl code itself, fill an issue.
+ * `:read`, the exception occurred during `read` and is more likely a syntax error. (May be an IO or any exception when `*read-eval*` is used.)
+ * `:eval`, the exception occurred during `eval`.
+ * `:print`, the exception occurred during `print`.
+ * `:repl`, the exception occurred in the repl code itself, fill an issue.
 
 #### `:log`
 
